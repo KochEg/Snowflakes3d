@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0415\u041C\\source\\repos\\snowflakes3d\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{209C545D-D09F-41E3-B27F-623E74FB5CF0}|snowflakes3d\\snowflakes3d.csproj|c:\\users\\\u043A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0435\u043C\\source\\repos\\snowflakes3d\\snowflakes3d\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C545D-D09F-41E3-B27F-623E74FB5CF0}|snowflakes3d\\snowflakes3d.csproj|solutionrelative:snowflakes3d\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C545D-D09F-41E3-B27F-623E74FB5CF0}|snowflakes3d\\snowflakes3d.csproj|c:\\users\\\u043A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0435\u043C\\source\\repos\\snowflakes3d\\snowflakes3d\\snowflakes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C545D-D09F-41E3-B27F-623E74FB5CF0}|snowflakes3d\\snowflakes3d.csproj|solutionrelative:snowflakes3d\\snowflakes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C545D-D09F-41E3-B27F-623E74FB5CF0}|snowflakes3d\\snowflakes3d.csproj|c:\\users\\\u043A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0435\u043C\\source\\repos\\snowflakes3d\\snowflakes3d\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C545D-D09F-41E3-B27F-623E74FB5CF0}|snowflakes3d\\snowflakes3d.csproj|solutionrelative:snowflakes3d\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{209C545D-D09F-41E3-B27F-623E74FB5CF0}|snowflakes3d\\snowflakes3d.csproj|c:\\users\\\u043A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0435\u043C\\source\\repos\\snowflakes3d\\snowflakes3d\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{209C545D-D09F-41E3-B27F-623E74FB5CF0}|snowflakes3d\\snowflakes3d.csproj|solutionrelative:snowflakes3d\\camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0415\u041C\\source\\repos\\snowflakes3d\\snowflakes3d\\Rectangle.cs",
+              "RelativeDocumentMoniker": "snowflakes3d\\Rectangle.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0415\u041C\\source\\repos\\snowflakes3d\\snowflakes3d\\Rectangle.cs",
+              "RelativeToolTip": "snowflakes3d\\Rectangle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:24:32.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Snowflakes.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0415\u041C\\source\\repos\\snowflakes3d\\snowflakes3d\\Snowflakes.cs",
+              "RelativeDocumentMoniker": "snowflakes3d\\Snowflakes.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0415\u041C\\source\\repos\\snowflakes3d\\snowflakes3d\\Snowflakes.cs",
+              "RelativeToolTip": "snowflakes3d\\Snowflakes.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwEIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:17:45.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Camera.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0415\u041C\\source\\repos\\snowflakes3d\\snowflakes3d\\Camera.cs",
+              "RelativeDocumentMoniker": "snowflakes3d\\Camera.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0415\u041C\\source\\repos\\snowflakes3d\\snowflakes3d\\Camera.cs",
+              "RelativeToolTip": "snowflakes3d\\Camera.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:16:00.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0415\u041C\\source\\repos\\snowflakes3d\\snowflakes3d\\Program.cs",
+              "RelativeDocumentMoniker": "snowflakes3d\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041A\u043E\u0447\u0435\u0442\u043A\u043E\u0432_\u0415\u041C\\source\\repos\\snowflakes3d\\snowflakes3d\\Program.cs",
+              "RelativeToolTip": "snowflakes3d\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowFwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T01:10:06.13Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
